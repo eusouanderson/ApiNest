@@ -91,9 +91,9 @@ describe('UsersService', () => {
   });
 
   it('should throw NotFoundException when updating non-existing user', () => {
-    expect(() =>
-      service.update('invalid-id', { name: 'New Name' }),
-    ).toThrow(NotFoundException);
+    expect(() => service.update('invalid-id', { name: 'New Name' })).toThrow(
+      NotFoundException,
+    );
   });
 
   it('should remove a user', () => {
