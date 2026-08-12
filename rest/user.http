@@ -1,0 +1,50 @@
+### 1. Criar Usuário
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "Anderson",
+  "email": "anderson@exemplo.com"
+}
+
+### 2. Listar Todos os Usuários
+GET http://localhost:3000/users
+
+### 3. Consultar Usuário por ID
+# Substitua o ID pelo retornado na criação/listagem
+
+GET http://localhost:3000/users/e4287de0-c13f-44b2-9f37-008411a640e2
+
+### 4. Atualizar Usuário (Nome e/ou E-mail)
+# Substitua o ID pelo retornado na criação/listagem
+
+PATCH http://localhost:3000/users/e4287de0-c13f-44b2-9f37-008411a640e2
+Content-Type: application/json
+
+{
+  "name": "Anderson Silva",
+  "email": "anderson.silva@exemplo.com"
+}
+
+### 5. Excluir Usuário
+# Substitua o ID pelo retornado na criação/listagem
+DELETE http://localhost:3000/users/e4287de0-c13f-44b2-9f37-008411a640e2
+
+### -------------------------------------------------------------
+### Comandos cURL Equivalentes (para terminal)
+### -------------------------------------------------------------
+
+# Criar Usuário:
+# curl -X POST http://localhost:3000/users -H "Content-Type: application/json" -d '{"name":"Anderson","email":"anderson@exemplo.com"}'
+
+# Listar Usuários:
+# curl -X GET http://localhost:3000/users
+
+# Consultar por ID:
+# curl -X GET http://localhost:3000/users/<USER_ID>
+
+# Atualizar Usuário:
+# curl -X PATCH http://localhost:3000/users/<USER_ID> -H "Content-Type: application/json" -d '{"name":"Anderson Silva"}'
+
+# Deletar Usuário:
+# curl -X DELETE http://localhost:3000/users/<USER_ID>
